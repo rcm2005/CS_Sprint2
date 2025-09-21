@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{082A0B4D-1234-4321-9ABC-FDECBA987654}") = "XpInvestimentos.Api", "src/XpInvestimentos.Api/XpInvestimentos.Api.csproj", "{9F4E6C10-5678-8765-ABCD-1234567890AB}"
+EndProject
+Project("{082A0B4D-1234-4321-9ABC-FDECBA987654}") = "XpInvestimentos.ConsoleUI", "src/XpInvestimentos.ConsoleUI/XpInvestimentos.ConsoleUI.csproj", "{B2E1B30E-C9E2-4F90-8D1B-98E7A1C2D123}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Any CPU = Debug|Any CPU
+        Release|Any CPU = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {9F4E6C10-5678-8765-ABCD-1234567890AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {9F4E6C10-5678-8765-ABCD-1234567890AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {9F4E6C10-5678-8765-ABCD-1234567890AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {9F4E6C10-5678-8765-ABCD-1234567890AB}.Release|Any CPU.Build.0 = Release|Any CPU
+        {B2E1B30E-C9E2-4F90-8D1B-98E7A1C2D123}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {B2E1B30E-C9E2-4F90-8D1B-98E7A1C2D123}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {B2E1B30E-C9E2-4F90-8D1B-98E7A1C2D123}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {B2E1B30E-C9E2-4F90-8D1B-98E7A1C2D123}.Release|Any CPU.Build.0 = Release|Any CPU
+    EndGlobalSection
+EndGlobal
